@@ -6,7 +6,7 @@
 * code  integer，状态码，1表示成功。
 * goodsList  数据格式为json对象。
 示例格式
-{"banner":[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***"}],"recommendGoods":[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","Price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","Price"："100~200"}]}
+{"banner":[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***"}],"recommendGoods":[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"}]}
 
 说明：banner与recommandedGoods的数量为可变但为空的。
 
@@ -21,8 +21,8 @@
 * pageNum    integer,每页的商品个数，该值由服务器返回，因为这样可以由服务其随时控制，而不需要小程序发布版本
 * goodsList  json对象
 示例格式
-[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","Price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","Price"："100~200"},
-{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","Price"："100~200"}]
+[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},
+{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"}]
 
 
 ## shop/goodsDetail
@@ -49,5 +49,5 @@
 *code        integer,状态码,1表示成功
 *goodsList   json对象,商品列表
 示例格式
-[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","Price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","Price"："100~200"},
-{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","Price"："100~200"}]
+[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},
+{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"}]
