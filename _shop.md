@@ -27,7 +27,7 @@
 
 ## shop/goodsDetail
 ### 参数
-*goodsId  string,商品Id,在首页和商品列表接口返回的结果中含有。
+* goodsId  string,商品Id,在首页和商品列表接口返回的结果中含有。
 
 ### 返回值
 * code            integer,状态码，1表示成功 
