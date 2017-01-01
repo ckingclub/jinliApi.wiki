@@ -5,7 +5,7 @@
 ### 返回值
 * code  integer，状态码，1表示成功。
 * goodsList  数据格式为json对象。
-示例格式
+<br>示例格式
 {"banner":[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***"}],"recommendGoods":[{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"}]}
 
 说明：banner与recommandedGoods的数量为可变但为空的。
@@ -20,7 +20,7 @@
 * code       integer,状态码，1表示成功
 * pageNum    integer,每页的商品个数，该值由服务器返回，因为这样可以由服务其随时控制，而不需要小程序发布版本
 * goodsList  json对象
-示例格式
+<br>示例格式
 [{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},
 {"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"}]
 
@@ -33,10 +33,10 @@
 * code            integer,状态码，1表示成功 
 * name            string，商品名称
 * imgUrls         json对象，商品展示图片链接，有多个，数量不定
-示例格式
+<br>示例格式
 ["www.***","www.***","www.***"]
 * specifications  json对象,可选规格
-示例格式
+<br>示例格式
 {"2*1.8":{"price":100},"2*1.8":{"price":100},"2*1.8":{"price":100}}
 * remarks         string,商品说明，一段长文字，具体格式待定
 
@@ -48,6 +48,6 @@
 ### 返回值
 * code        integer,状态码,1表示成功
 * goodsList   json对象,商品列表
-示例格式
+<br>示例格式
 [{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},
 {"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"}]
