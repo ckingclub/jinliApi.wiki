@@ -20,7 +20,7 @@
 * code       integer,状态码，1表示成功
 * pageNum    integer,每页的商品个数，该值由服务器返回，因为这样可以由服务其随时控制，而不需要小程序发布版本
 * goodsList  json对象
-<br>示例格式
+<br>示例格式<br>
 [{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},
 {"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"}]
 
