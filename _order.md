@@ -45,6 +45,8 @@ code    integer,状态码，1表示成功
 ## order/addShoppingCart
 ### 参数
 * goodsId     string,商品唯一标识
+* specifications  string,规格
+* num          integer,数量
 
 ### 返回值
 * code        integer,状态码,1表示成功
