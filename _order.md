@@ -44,6 +44,7 @@ code    integer,状态码，1表示成功
 
 ## order/addShoppingCart
 ### 参数
+* openId      string,用户唯一标识
 * goodsId     string,商品唯一标识
 * specifications  string,规格
 * num          integer,数量
