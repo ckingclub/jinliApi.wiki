@@ -14,11 +14,9 @@
 ## shop/goodsList
 ### 参数
 * type  integer，商品类型，1表示床单，2表示被罩，3表示枕套，21表示被子，31表示枕头...待定
-* page  integer，当前页数，页数从1开始
 
 ### 返回值
 * code       integer,状态码，1表示成功
-* pageNum    integer,每页的商品个数，该值由服务器返回，因为这样可以由服务其随时控制，而不需要小程序发布版本
 * goodsList  json对象
 <br>示例格式<br>
 [{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},{"goodsId":"JLZT201701011253","goodsName":"枕头","imgUrl":"www.***","price"："100~200"},
