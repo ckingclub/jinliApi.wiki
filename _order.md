@@ -59,7 +59,7 @@ code    integer,状态码，1表示成功
 
 ### 返回值
 * code              integer,状态码，1表示成功
-* shoppingCarList   json对象
+* shoppingCartList   json对象
 <br>格式说明<br>
 {"goodsId":"JLZT201701011243","name":"枕头","specifications":"2*2","imgUrl":"www.***","num":1,"price":100}
 
