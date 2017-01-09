@@ -25,7 +25,7 @@ code    integer,状态码，1表示成功
 * code         integer,状态码,1表示成功
 * orderList    json对象，订单列表
 <br>格式说明<br>
-[{"orderId":"JLOR201701011243","price":"234","goodsList":{"枕头"："www.\*,"枕头"："www.\*,"枕头"："www.\*"},"createDate":"20170101142315"},{"orderId":"JLOR201701011243","price":"234"，"goodsList":{"枕头"："www.\*,"枕头"："www.\*,"枕头"："www.\*"},"createDate":"20170101142315"},{"orderId":"JLOR201701011243","price":"234"，"goodsList":{"枕头"："www.\*,"枕头"："www.\*,"枕头"："www.\*"},"createDate":"20170101142315"}]
+[{"orderId":"JLOR201701011243","price":"234","goodsList":{"枕头"："www.\*,"枕头"："www.\*,"枕头"："www.\*"},"createDate":"20170101142315"},{"orderId":"JLOR201701011243","price":"234"，"goodsList":{"枕头"："www.\*,"枕头"："www.\*,"枕头"："www.\*"},"createDate":"20170101142315"},{"orderId":"JLOR201701011243","price":"234"，"goodsList":{"JLZT201701011234"：["枕头","www.\*"],"JLZT201701011234"：["枕头","www.\*"],"JLZT201701011234"：["枕头","www.\*"]},"createDate":"20170101142315"}]
 
 
 ## order/orderDetail
