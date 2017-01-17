@@ -3,7 +3,7 @@
 * openId       string,用户唯一标识
 * orderDetail  json对象
 <br>格式说明<br>
-[{"goodsId":"JLZT201601011243","specifications":"2\*4","number":1,"price":110},{"goodsId":"JLZT201601011243","specifications":"2\*4","number":1,"price":110},{"goodsId":"JLZT201601011243","specifications":"2*4","number":1,"price":110}]
+[{"goodsId":"JLZT201601011243","specifications":"2\*4","num":1,"price":110},{"goodsId":"JLZT201601011243","specifications":"2\*4","num":1,"price":110},{"goodsId":"JLZT201601011243","specifications":"2*4","num":1,"price":110}]
 
 ### 返回值
 * code         integer,状态码，1表示成功
